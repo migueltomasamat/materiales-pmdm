@@ -1,0 +1,16 @@
+site/
+.cache/
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.env
+.gradle/
+build/
+local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+.godot/
+.idea/
